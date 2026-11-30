@@ -452,7 +452,7 @@ function getIt(latest) {
   <div class="actions"><a class="button" href="${MARKETPLACE}">Установить из Marketplace</a>${latest.vscode ? `<a class="link" href="#files-vscode">или файлом</a>` : ""}</div>
 </div>${latest.vscode ? versionLine(latest.vscode) : ""}`
   const desktop = latest.desktop
-    ? `<div class="card get"><p class="get-title">Приложение CodeMama Desktop</p><p class="get-text">Агент в своём окне: проекты, чаты и браузер агента.</p><div class="actions"><a class="button" href="#files-desktop">Скачать</a></div></div>${versionLine(latest.desktop)}`
+    ? `<div class="card get"><p class="get-title">Приложение CodeMama Desktop</p><p class="get-text">Агент в своём окне: проекты, чаты, задачи в фоне и по расписанию.</p><div class="actions"><a class="button" href="#files-desktop">Скачать</a></div></div>${versionLine(latest.desktop)}`
     : ""
   return `<div class="get-grid"><div>${cli}</div><div>${vscode}${desktop}</div></div>`
 }
