@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-25",
+  "generated": "2026-12-18",
   "suite": {
     "name": "base",
     "tasks": 25,
@@ -86,6 +86,42 @@
           "medianSeconds": 53,
           "credits": 41.31,
           "inputTokens": 2640066
+        }
+      ]
+    },
+    {
+      "title": "CodeMama на codemama-1.2-high",
+      "model": "codemama-1.2-high",
+      "series": [
+        {
+          "label": "0.1.1",
+          "date": "2026-12-18",
+          "passed": 25,
+          "total": 25
+        },
+        {
+          "label": "0.1.2",
+          "date": "2026-12-18",
+          "passed": 25,
+          "total": 25
+        }
+      ]
+    },
+    {
+      "title": "CodeMama на codemama-1.2-medium",
+      "model": "codemama-1.2-medium",
+      "series": [
+        {
+          "label": "0.1.1",
+          "date": "2026-12-18",
+          "passed": 25,
+          "total": 25
+        },
+        {
+          "label": "0.1.2",
+          "date": "2026-12-18",
+          "passed": 25,
+          "total": 25
         }
       ]
     }
