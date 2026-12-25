@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-25",
   "suite": {
     "name": "base",
     "tasks": 25,
@@ -104,6 +104,12 @@
           "date": "2026-12-18",
           "passed": 25,
           "total": 25
+        },
+        {
+          "label": "0.1.3",
+          "date": "2026-12-25",
+          "passed": 25,
+          "total": 25
         }
       ]
     },
@@ -115,13 +121,52 @@
           "label": "0.1.1",
           "date": "2026-12-18",
           "passed": 25,
-          "total": 25
+          "total": 25,
+          "medianSeconds": 34
         },
         {
           "label": "0.1.2",
           "date": "2026-12-18",
           "passed": 25,
-          "total": 25
+          "total": 25,
+          "medianSeconds": 37
+        },
+        {
+          "label": "0.1.3",
+          "date": "2026-12-25",
+          "passed": 25,
+          "total": 25,
+          "medianSeconds": 25
+        }
+      ]
+    },
+    {
+      "title": "CodeMama на codemama-1.2-low",
+      "model": "codemama-1.2-low",
+      "series": [
+        {
+          "label": "0.1.1",
+          "date": "2026-12-18",
+          "passed": 25,
+          "total": 25,
+          "credits": 29.71,
+          "inputTokens": 1806490
+        },
+        {
+          "label": "0.1.2",
+          "date": "2026-12-18",
+          "passed": 24,
+          "total": 25,
+          "credits": 48.76,
+          "inputTokens": 3617328
+        },
+        {
+          "label": "0.1.3",
+          "date": "2026-12-25",
+          "passed": 25,
+          "total": 25,
+          "credits": 28.24,
+          "inputTokens": 1753162
         }
       ]
     }
